@@ -1,4 +1,4 @@
-## Hi there 👋
+## i love doomscrolling and procrastinating
 
 <!--
 **cr0w-l0rd/cr0w-l0rd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
